@@ -2,6 +2,8 @@
 
 A robot leg learns to kick a football so it stops right on a target, on any grass.
 
+> **Work in progress.** Next: PPO uses the knee too, aiming left and right, and tests on unseen turf and noisier sensors.
+
 ![A simulated robot leg kicks a football to a red target](media/kick.gif)
 
 The same kick rolls 10 m on short turf but only 4 m on long grass. So the robot first
@@ -9,7 +11,7 @@ The same kick rolls 10 m on short turf but only 4 m on long grass. So the robot 
 
 ![Long grass: the blind robot stops 2.08 m short, the robot that taps first stops 0.05 m from the target](media/blind_vs_estimate.gif)
 
-## Results
+## First results
 
 | | Blind | With estimate | Knows true values |
 | --- | --- | --- | --- |
