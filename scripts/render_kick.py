@@ -32,12 +32,13 @@ LOOK = """
 """
 
 
-def scene_with_looks(ball: Ball, turf: Turf) -> Scene:
+def scene_with_looks(ball: Ball, turf: Turf, target: float = TARGET) -> Scene:
+    """The kick scene with a grass texture, a sky and a red target marker."""
     xml = build_xml(ball, turf)
     xml = xml.replace('<compiler angle="radian"/>', '<compiler angle="radian"/>' + LOOK)
     xml = xml.replace('size="0 0 0.5" rgba="0.25 0.55 0.3 1"/>',
                       'size="0 0 0.5" material="grass"/>\n'
-                      f'    <geom name="target" type="cylinder" pos="{TARGET} 0 0.001" size="0.25 0.001" '
+                      f'    <geom name="target" type="cylinder" pos="{target} 0 0.001" size="0.25 0.001" '
                       'rgba="0.91 0.22 0.16 0.9"/>')
     return Scene(ball, turf, xml)
 
